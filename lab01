@@ -1,0 +1,2 @@
+name = "Vince"
+print("Hello, {name}. The environment works.")
